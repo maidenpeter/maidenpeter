@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://maidenpeter.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-maidenpeter.github.io-f0a63a?style=flat-square&labelColor=0f1b2d"></a>
   <a href="https://linkedin.com/in/marion-peter"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-marion--peter-25a3a4?style=flat-square&labelColor=0f1b2d"></a>
-  <a href="mailto:wmarionpeter@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-wmarionpeter%40gmail.com-ede7d8?style=flat-square&labelColor=0f1b2d"></a>
+  <a href="mailto:marionpeter@nuruops.com"><img alt="Email" src="https://img.shields.io/badge/email-marionpeter%40nuruops.com-ede7d8?style=flat-square&labelColor=0f1b2d"></a>
   <img alt="SOA Affiliate Member" src="https://img.shields.io/badge/SOA-affiliate_member-9c9b94?style=flat-square&labelColor=0f1b2d">
 </p>
 
@@ -102,4 +102,4 @@ Click a picture to open the live page or app.
 - **Software Engineering Certificate**, Moringa School, 2025.
 - **Kenya Re Hackathon**: 3rd place in the risk modeling challenge, 2026. 4th place, 2025.
 
-<p align="center"><sub>Open to actuarial, reserving and reinsurance roles. The fastest way to reach me is <a href="mailto:wmarionpeter@gmail.com">email</a>.</sub></p>
+<p align="center"><sub>The fastest way to reach me is <a href="mailto:marionpeter@nuruops.com">email</a>.</sub></p>
