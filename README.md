@@ -12,14 +12,12 @@
   <img alt="Kenya Re Hackathon, 3rd place 2026" src="https://img.shields.io/badge/Kenya_Re_hackathon-3rd_place_2026-f0a63a?style=flat-square&labelColor=0f1b2d">
 </p>
 
-I am an actuarial analyst who builds tools. I spent three years at MUA, joining in 2022 as a data analyst intern and leaving in 2025 as Reserving Analyst. There I worked on IBNR for health, motor and non-motor classes, the reinsurance data mart, and the data behind the group's IFRS 17 results. Now I am Actuarial Engineer at NuruOps, building broker placement and premium tracking tools.
-
-On GitHub I rebuild insurance markets from public data, test reserving methods until they break, and ship the result as an app you can open. Each project says whether it runs on public figures or a synthetic book.
+I build actuarial tools. Here I rebuild insurance markets from public data, test reserving methods until they break, and ship the result as an app you can open. Each project says whether it runs on public figures or a synthetic book.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/numbers-light.svg">
-  <img alt="42,246 checks on Kenya's insurance data, none of them unexplained. 3 of 5 failed Kenyan insurers sat in my scorecard's bottom fifth a year before. 50%: paid chain ladder under-reserve after a 3-month, 30% payment slowdown. KSh 52.6bn lost on Kenyan motor underwriting, 2018 to 2025. 332 tests behind KilimoShield. Weeks to days: to build IFRS 17 inputs at MUA, after I automated the work." src="assets/numbers-light.svg" width="100%">
+  <img alt="42,246 checks on Kenya's insurance data, none of them unexplained. 3 of 5 failed Kenyan insurers sat in my scorecard's bottom fifth a year before. 50%: paid chain ladder under-reserve after a 3-month, 30% payment slowdown. KSh 52.6bn lost on Kenyan motor underwriting, 2018 to 2025. 332 tests behind KilimoShield." src="assets/numbers-light.svg" width="100%">
 </picture>
 
 ## Ask my work a question
@@ -101,48 +99,32 @@ A parametric insurance product for Kenyan mixed farms, from the risk model to co
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/builds-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/builds-light.svg">
-  <img alt="Five more builds from 2026. BimaPlacement, a reinsurance placement platform: submission from a broker, AI intake extraction, reinsurer matchmaker, quote and syndicate, bind treaty or facultative. Lumira, claims documents read without guessing: upload, three OCR passes, every word scored, a person checks critical fields, signed Trust Certificate. CargoShield, a trust and risk layer for a cargo airline: air waybill or QR scan, genuine or suspicious, risk score 0 to 100 with reasons, HIGH goes to a person, cover quote from the score. Mapema, drought early warning for northern Kenya: forecast 1 to 3 months ahead, household decision in shillings, SMS in Kiswahili, works on a basic phone. Mizani, a complaints case system for the Advocates Complaints Commission built at the KISP x GDSAI 2026 hackathon: scan a QR code, speak the complaint in Kiswahili or English, case file ranked by harm and urgency, staff review and approve, SMS update at every step." src="assets/builds-light.svg" width="100%">
+  <img alt="Four more builds from 2026. Lumira, claims documents read without guessing: upload, three OCR passes, every word scored, a person checks critical fields, signed Trust Certificate. CargoShield, a trust and risk layer for a cargo airline: air waybill or QR scan, genuine or suspicious, risk score 0 to 100 with reasons, HIGH goes to a person, cover quote from the score. Mapema, drought early warning for northern Kenya: forecast 1 to 3 months ahead, household decision in shillings, SMS in Kiswahili, works on a basic phone. Mizani, a complaints case system for the Advocates Complaints Commission built at the KISP x GDSAI 2026 hackathon: scan a QR code, speak the complaint in Kiswahili or English, case file ranked by harm and urgency, staff review and approve, SMS update at every step." src="assets/builds-light.svg" width="100%">
 </picture>
 
-<sub>The code for these five is private. Mapema and CargoShield are on my <a href="https://maidenpeter.github.io/">portfolio</a>, and I am glad to walk through any of them.</sub>
+<sub>The code for these four is private. Mapema and CargoShield are on my <a href="https://maidenpeter.github.io/">portfolio</a>, and I am glad to walk through any of them.</sub>
 
 **Also on GitHub**
 
 - **[Kenya Insurance Data](https://github.com/maidenpeter/ira-kenya-data)**: the data under the Kenya series, checked 42,246 times, with an [Insurer Explorer](https://maidenpeter.github.io/ira-kenya-data/explorer/kenya-insurer-explorer.html) for any insurer and any year.
 - **[Kenya Reinsurance Flows](https://maidenpeter.github.io/ira-kenya-insurance/page/kenya-insurance-reinsurance-flows.html)**: Kenyan general insurers ceded KSh 66.6bn in 2025, 29.3% of what they wrote.
 - **[Reserve adequacy test](https://maidenpeter.github.io/work/reserve-adequacy/)**: 98 insurer-years from 35 Kenyan general insurers, from the regulator's claims statistics.
-- **[Mafuriko](https://github.com/maidenpeter/mafuriko-cat-model)**: an explainable flood model for an underwriter, built for the Kenya Re catastrophe modeling hackathon.
+- **[Mafuriko](https://github.com/maidenpeter/mafuriko-cat-model)**: an explainable flood model for an underwriter, built for the Kenya Re risk modelling hackathon.
 - **[Cargo Ops Lab](https://cargo-ops-lab.streamlit.app/)**: a simulated import cargo terminal, from late freight to staffing each shift. [Code](https://github.com/maidenpeter/cargo-ops-lab)
 - **[M-Pesa Statement to Excel](https://maidenpeter.github.io/mpesa-statement-to-excel/)**: M-Pesa PDF statements into a checked Excel workbook, in the browser, with nothing uploaded. [Code](https://github.com/maidenpeter/mpesa-statement-to-excel)
-
-## Career
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/career-light.svg">
-  <img alt="Career timeline: Data Analyst Intern at MUA Kenya 2022 to 2023, Actuarial Analyst at MUA Kenya 2023 to 2024, Reserving Analyst at MUA Group 2024 to 2025, Actuarial Engineer at NuruOps from 2025. BBS Actuarial Science, Strathmore, 2023. Kenya Re Hackathon 4th in 2025 and 3rd in 2026. SOA Affiliate Member since November 2026, Exam P in March 2027." src="assets/career-light.svg" width="100%">
-</picture>
-
-**Actuarial Engineer**, NuruOps Limited &nbsp;<sub>2025 to now</sub><br>Built Premium Pulse, a platform in pilot that supports broker placement and tracks insurance premiums daily, and wrote its rating engine for medical, motor and travel cover.
-
-**Reserving Analyst**, MUA Group &nbsp;<sub>2024 to 2025</sub><br>Calculated IBNR for health, motor and non-motor classes with chain ladder and Bornhuetter-Ferguson, and ran reserve adequacy tests on the results. Automated all claims triangles in Excel VBA, from hours to a few minutes. Supported IFRS 17 reporting at group level.
-
-**Actuarial Analyst**, MUA Kenya &nbsp;<sub>2023 to 2024</sub><br>Built the reinsurance data mart that matched system reinsurance shares to amounts already paid in bordereaux. Built the inputs fed into Moody's RiskIntegrity for IFRS 17, then automated them, from weeks to a few days.
-
-**Data Analyst Intern**, MUA Kenya &nbsp;<sub>2022 to 2023</sub><br>Monthly claims reports, loss ratios by client and intermediary, and Power BI dashboards.
 
 ## Toolkit
 
 - **Actuarial**: IBNR reserving (chain ladder, Mack, Bornhuetter-Ferguson, bootstrap), IFRS 17 data and measurement, pricing, parametric product design, persistency and claims experience analysis.
 - **Reinsurance**: bordereaux, cession and recovery allocation, cedant screening, placement.
-- **Code and data**:<br>![SQL](https://img.shields.io/badge/SQL-0f1b2d?style=flat-square) ![Python](https://img.shields.io/badge/Python-0f1b2d?style=flat-square&logo=python&logoColor=f0a63a) ![R](https://img.shields.io/badge/R-0f1b2d?style=flat-square&logo=r&logoColor=f0a63a) ![DuckDB](https://img.shields.io/badge/DuckDB-0f1b2d?style=flat-square&logo=duckdb&logoColor=f0a63a) ![Streamlit](https://img.shields.io/badge/Streamlit-0f1b2d?style=flat-square&logo=streamlit&logoColor=f0a63a) ![Shiny](https://img.shields.io/badge/Shiny-0f1b2d?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-0f1b2d?style=flat-square&logo=typescript&logoColor=f0a63a) ![Excel VBA and Power Query](https://img.shields.io/badge/Excel_VBA,_Power_Query-0f1b2d?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-0f1b2d?style=flat-square) ![Moody's RiskIntegrity](https://img.shields.io/badge/Moody%27s_RiskIntegrity-0f1b2d?style=flat-square) ![Git](https://img.shields.io/badge/Git-0f1b2d?style=flat-square&logo=git&logoColor=f0a63a)
+- **Code and data**:<br>![SQL](https://img.shields.io/badge/SQL-0f1b2d?style=flat-square) ![Python](https://img.shields.io/badge/Python-0f1b2d?style=flat-square&logo=python&logoColor=f0a63a) ![R](https://img.shields.io/badge/R-0f1b2d?style=flat-square&logo=r&logoColor=f0a63a) ![DuckDB](https://img.shields.io/badge/DuckDB-0f1b2d?style=flat-square&logo=duckdb&logoColor=f0a63a) ![Streamlit](https://img.shields.io/badge/Streamlit-0f1b2d?style=flat-square&logo=streamlit&logoColor=f0a63a) ![Shiny](https://img.shields.io/badge/Shiny-0f1b2d?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-0f1b2d?style=flat-square&logo=typescript&logoColor=f0a63a) ![Excel VBA and Power Query](https://img.shields.io/badge/Excel_VBA,_Power_Query-0f1b2d?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-0f1b2d?style=flat-square) ![Git](https://img.shields.io/badge/Git-0f1b2d?style=flat-square&logo=git&logoColor=f0a63a)
 
 ## Education and recognition
 
-- **Bachelor of Business Science, Actuarial Science**, Strathmore University, 2023. Second Class Honors (Upper Division).
+- **BSc Actuarial Science**, Strathmore University, 2023. Second Class Honors (Upper Division).
 - **MSc Data Science and Analytics** (Business Analytics), Strathmore University, in progress.
 - **Society of Actuaries**: Affiliate Member since November 2026, sitting Exam P in March 2027.
 - **Software Engineering Certificate**, Moringa School, 2025.
-- **Kenya Re Hackathon**: 3rd place in the risk modeling challenge, 2026. 4th place, 2025.
+- **Kenya Re Hackathon**: 3rd place in the risk modelling challenge, 2026. 4th place, 2025.
 
 <p align="center"><sub>The fastest way to reach me is <a href="mailto:marionpeter@nuruops.com">email</a>.</sub></p>
