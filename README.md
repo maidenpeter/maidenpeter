@@ -17,7 +17,7 @@ I build actuarial tools. Here I rebuild insurance markets from public data, test
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/numbers-light.svg">
-  <img alt="42,246 checks on Kenya's insurance data, none of them unexplained. 3 of 5 failed Kenyan insurers sat in my scorecard's bottom fifth a year before. 50%: paid chain ladder under-reserve after a 3-month, 30% payment slowdown. KSh 52.6bn lost on Kenyan motor underwriting, 2018 to 2025. 332 tests behind KilimoShield." src="assets/numbers-light.svg" width="100%">
+  <img alt="42,246 checks on Kenya's insurance data, none of them unexplained. 3 of 5 failed Kenyan insurers sat in my scorecard's bottom fifth a year before. 50%: paid chain ladder under-reserve after a 3-month, 30% payment slowdown. KSh 52.6bn lost on Kenyan motor underwriting, 2018 to 2025. 332 tests behind KilimoShield. 31% to 48% added in a year to Kenyan general insurers' estimates of reported claims, 2023 to 2025." src="assets/numbers-light.svg" width="100%">
 </picture>
 
 ## Ask my work a question
@@ -108,10 +108,20 @@ A parametric insurance product for Kenyan mixed farms, from the risk model to co
 
 - **[Kenya Insurance Data](https://github.com/maidenpeter/ira-kenya-data)**: the data under the Kenya series, checked 42,246 times, with an [Insurer Explorer](https://maidenpeter.github.io/ira-kenya-data/explorer/kenya-insurer-explorer.html) for any insurer and any year.
 - **[Kenya Reinsurance Flows](https://maidenpeter.github.io/ira-kenya-insurance/page/kenya-insurance-reinsurance-flows.html)**: Kenyan general insurers ceded KSh 66.6bn in 2025, 29.3% of what they wrote.
-- **[Reserve adequacy test](https://maidenpeter.github.io/work/reserve-adequacy/)**: 98 insurer-years from 35 Kenyan general insurers, from the regulator's claims statistics.
+- **[Reserve adequacy test](https://maidenpeter.github.io/work/reserve-adequacy/)**: Kenyan general insurers raised their estimates of claims already reported by 31% to 48% of the year's opening outstanding, 2023 to 2025. Of the 30 insurers in all three years, 18 raised them by more than 5% every year. Read from the regulator's claims statistics.
+- **[Kenya Claims Settlement](https://maidenpeter.github.io/ira-kenya-insurance/page/kenya-claims-settlement.html)**: in an average quarter of 2025, general insurers paid 11.7% of the liability claims open to them; life insurers paid 78.7% of theirs. 125,141 liability claims, KSh 33.4bn, were still outstanding at the end of 2025.
 - **[Mafuriko](https://github.com/maidenpeter/mafuriko-cat-model)**: an explainable flood model for an underwriter, built for the Kenya Re risk modelling hackathon.
 - **[Cargo Ops Lab](https://cargo-ops-lab.streamlit.app/)**: a simulated import cargo terminal, from late freight to staffing each shift. [Code](https://github.com/maidenpeter/cargo-ops-lab)
 - **[M-Pesa Statement to Excel](https://maidenpeter.github.io/mpesa-statement-to-excel/)**: M-Pesa PDF statements into a checked Excel workbook, in the browser, with nothing uploaded. [Code](https://github.com/maidenpeter/mpesa-statement-to-excel)
+
+## How I work
+
+- **Rebuild before analysing.** A regulator's table is a secondary source, so every IRA table is rebuilt from its parts and matched to the printed total before any finding is drawn from it.
+- **Read across quarters as well as down the page.** A return can add up and still be wrong. Twelve IRA returns pass every identity but fail against the same insurer's other quarters, so they are flagged and kept out of quarterly totals.
+- **Flag, never delete.** Excluded rows stay in the data with a flag, so anyone can reverse or audit an exclusion.
+- **Say what it cannot tell you.** Each page names its data and method before its first finding and ends with its limits.
+- **Make it rerun.** One command rebuilds each repository from the raw files, and GitHub Actions runs the tests on every push.
+- **Show my own errors.** When a check catches a mistake of mine, the fix and what it changed are written up, not quietly patched.
 
 ## Toolkit
 
