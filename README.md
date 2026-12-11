@@ -8,6 +8,7 @@
   <a href="https://maidenpeter.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-maidenpeter.github.io-f0a63a?style=flat-square&labelColor=0f1b2d"></a>
   <a href="https://linkedin.com/in/marion-peter"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-marion--peter-25a3a4?style=flat-square&labelColor=0f1b2d"></a>
   <a href="mailto:marionpeter@nuruops.com"><img alt="Email" src="https://img.shields.io/badge/email-marionpeter%40nuruops.com-ede7d8?style=flat-square&labelColor=0f1b2d"></a>
+  <br>
   <img alt="SOA Affiliate Member" src="https://img.shields.io/badge/SOA-affiliate_member-9c9b94?style=flat-square&labelColor=0f1b2d">
   <img alt="Kenya Re Hackathon, 3rd place 2026" src="https://img.shields.io/badge/Kenya_Re_hackathon-3rd_place_2026-f0a63a?style=flat-square&labelColor=0f1b2d">
 </p>
@@ -104,24 +105,62 @@ A parametric insurance product for Kenyan mixed farms, from the risk model to co
 
 <sub>The code for these four is private. Mapema and CargoShield are on my <a href="https://maidenpeter.github.io/">portfolio</a>, and I am glad to walk through any of them.</sub>
 
-**Also on GitHub**
+## More work
 
-- **[Kenya Insurance Data](https://github.com/maidenpeter/ira-kenya-data)**: the data under the Kenya series, checked 42,246 times, with an [Insurer Explorer](https://maidenpeter.github.io/ira-kenya-data/explorer/kenya-insurer-explorer.html) for any insurer and any year.
-- **[Kenya Reinsurance Flows](https://maidenpeter.github.io/ira-kenya-insurance/page/kenya-insurance-reinsurance-flows.html)**: Kenyan general insurers ceded KSh 66.6bn in 2025, 29.3% of what they wrote.
-- **[Reserve adequacy test](https://maidenpeter.github.io/work/reserve-adequacy/)**: Kenyan general insurers raised their estimates of claims already reported by 31% to 48% of the year's opening outstanding, 2023 to 2025. Of the 30 insurers in all three years, 18 raised them by more than 5% every year. Read from the regulator's claims statistics.
-- **[Kenya Claims Settlement](https://maidenpeter.github.io/ira-kenya-insurance/page/kenya-claims-settlement.html)**: in an average quarter of 2025, general insurers paid 11.7% of the liability claims open to them; life insurers paid 78.7% of theirs. 125,141 liability claims, KSh 33.4bn, were still outstanding at the end of 2025.
-- **[Mafuriko](https://github.com/maidenpeter/mafuriko-cat-model)**: an explainable flood model for an underwriter, built for the Kenya Re risk modelling hackathon.
-- **[Cargo Ops Lab](https://cargo-ops-lab.streamlit.app/)**: a simulated import cargo terminal, from late freight to staffing each shift. [Code](https://github.com/maidenpeter/cargo-ops-lab)
-- **[M-Pesa Statement to Excel](https://maidenpeter.github.io/mpesa-statement-to-excel/)**: M-Pesa PDF statements into a checked Excel workbook, in the browser, with nothing uploaded. [Code](https://github.com/maidenpeter/mpesa-statement-to-excel)
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://maidenpeter.github.io/ira-kenya-data/explorer/kenya-insurer-explorer.html"><img src="assets/shots/explorer.webp" alt="The Kenya Insurer Explorer: all general insurers in 2025, with premium, loss and combined ratios, underwriting against investments, and quarter by quarter"></a>
+      <br><b>Kenya Insurance Data</b>
+      <br><sub>The data under the Kenya series, checked 42,246 times, with an Insurer Explorer for any insurer and any year.</sub>
+      <br><sub><a href="https://maidenpeter.github.io/ira-kenya-data/explorer/kenya-insurer-explorer.html">Explorer</a> &middot; <a href="https://github.com/maidenpeter/ira-kenya-data">Code</a> &middot; Python</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://maidenpeter.github.io/ira-kenya-insurance/page/kenya-insurance-reinsurance-flows.html"><img src="assets/shots/flows.webp" alt="Kenya Reinsurance Flows: the share of each class's premium ceded in 2025, and where the ceded premium comes from"></a>
+      <br><b>Kenya Reinsurance Flows</b>
+      <br><sub>Kenyan general insurers ceded KSh 66.6bn in 2025, 29.3% of what they wrote, by class, insurer and size.</sub>
+      <br><sub><a href="https://maidenpeter.github.io/ira-kenya-insurance/page/kenya-insurance-reinsurance-flows.html">Live</a> &middot; <a href="https://github.com/maidenpeter/ira-kenya-insurance">Code</a> &middot; Python</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://maidenpeter.github.io/work/reserve-adequacy/"><img src="assets/shots/adequacy.webp" alt="Reserve adequacy test: estimates of reported claims raised by 31% to 48% a year, 2023 to 2025"></a>
+      <br><b>Reserve adequacy test</b>
+      <br><sub>Kenyan general insurers raised their estimates of claims already reported by 31% to 48% a year, 2023 to 2025. 18 of 30 did it every year.</sub>
+      <br><sub><a href="https://maidenpeter.github.io/work/reserve-adequacy/">Live</a> &middot; <a href="https://github.com/maidenpeter/maidenpeter.github.io">Code</a> &middot; Python</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://maidenpeter.github.io/ira-kenya-insurance/page/kenya-claims-settlement.html"><img src="assets/shots/claims.webp" alt="Kenya Claims Settlement: liability claims outstanding at the end of each quarter, 2017 to 2026"></a>
+      <br><b>Kenya Claims Settlement</b>
+      <br><sub>In an average quarter of 2025, general insurers paid 11.7% of the liability claims open to them; life insurers paid 78.7%.</sub>
+      <br><sub><a href="https://maidenpeter.github.io/ira-kenya-insurance/page/kenya-claims-settlement.html">Live</a> &middot; <a href="https://github.com/maidenpeter/ira-kenya-insurance">Code</a> &middot; Python</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://cargo-ops-lab.streamlit.app/"><img src="assets/shots/cargo-ops.webp" alt="Cargo Ops Lab: four rostering policies compared on the same disrupted arrivals"></a>
+      <br><b>Cargo Ops Lab</b>
+      <br><sub>A simulated import cargo terminal, from late freight to staffing each shift. Synthetic data.</sub>
+      <br><sub><a href="https://cargo-ops-lab.streamlit.app/">Live</a> &middot; <a href="https://github.com/maidenpeter/cargo-ops-lab">Code</a> &middot; Python, Streamlit</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://maidenpeter.github.io/mpesa-statement-to-excel/"><img src="assets/shots/mpesa.webp" alt="M-Pesa Statement to Excel: a test statement read in the browser, with totals and a download button"></a>
+      <br><b>M-Pesa Statement to Excel</b>
+      <br><sub>M-Pesa PDF statements into a checked Excel workbook, in the browser, with nothing uploaded.</sub>
+      <br><sub><a href="https://maidenpeter.github.io/mpesa-statement-to-excel/">Live</a> &middot; <a href="https://github.com/maidenpeter/mpesa-statement-to-excel">Code</a> &middot; JavaScript</sub>
+    </td>
+  </tr>
+</table>
+
+Also: **[Mafuriko](https://github.com/maidenpeter/mafuriko-cat-model)**, an explainable flood model for an underwriter, built for the Kenya Re risk modelling hackathon.
 
 ## How I work
 
-- **Rebuild before analysing.** A regulator's table is a secondary source, so every IRA table is rebuilt from its parts and matched to the printed total before any finding is drawn from it.
-- **Read across quarters as well as down the page.** A return can add up and still be wrong. Twelve IRA returns pass every identity but fail against the same insurer's other quarters, so they are flagged and kept out of quarterly totals.
-- **Flag, never delete.** Excluded rows stay in the data with a flag, so anyone can reverse or audit an exclusion.
-- **Say what it cannot tell you.** Each page names its data and method before its first finding and ends with its limits.
-- **Make it rerun.** One command rebuilds each repository from the raw files, and GitHub Actions runs the tests on every push.
-- **Show my own errors.** When a check catches a mistake of mine, the fix and what it changed are written up, not quietly patched.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/how-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/how-light.svg">
+  <img alt="Rebuild before analysing: A regulator's table is a secondary source. Every IRA table is rebuilt from its parts and matched to the printed total first. Read across quarters: A return can add up and still be wrong. Twelve IRA returns fail against the same insurer's other quarters, so they are kept out of totals. Flag, never delete: Excluded rows stay in the data with a flag, so anyone can reverse or audit an exclusion. Say what it cannot tell you: Each page names its data and method before its first finding, and ends with its limits. Make it rerun: One command rebuilds each repository from the raw files, and GitHub Actions runs the tests on every push. Show my own errors: When a check catches a mistake of mine, the fix and what it changed are written up, not quietly patched." src="assets/how-light.svg" width="100%">
+</picture>
+
+<sub>The same rules, with the checks behind them, are on my <a href="https://maidenpeter.github.io/#method">portfolio</a>.</sub>
 
 ## Toolkit
 
@@ -137,4 +176,12 @@ A parametric insurance product for Kenyan mixed farms, from the risk model to co
 - **Software Engineering Certificate**, Moringa School, 2025.
 - **Kenya Re Hackathon**: 3rd place in the risk modelling challenge, 2026. 4th place, 2025.
 
-<p align="center"><sub>The fastest way to reach me is <a href="mailto:marionpeter@nuruops.com">email</a>.</sub></p>
+<p>
+<a href="mailto:marionpeter@nuruops.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contact-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/contact-light.svg">
+  <img alt="Questions about any of this? Write to marionpeter@nuruops.com, or open the portfolio at maidenpeter.github.io." src="assets/contact-light.svg" width="100%">
+</picture></a>
+</p>
+
+<p align="center"><sub><a href="mailto:marionpeter@nuruops.com">Email</a> &middot; <a href="https://maidenpeter.github.io/">Portfolio</a> &middot; <a href="https://linkedin.com/in/marion-peter">LinkedIn</a></sub></p>
